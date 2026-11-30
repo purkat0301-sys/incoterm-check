@@ -1,0 +1,7 @@
+shipment_id,incoterm,place,mode,insurance
+S-100,FOB,Shanghai,sea,no
+S-101,FOB,Shanghai,air,no
+S-102,CIF,Hamburg,sea,no
+S-103,DAT,Rotterdam terminal,sea,no
+S-104,DAP,,road,no
+S-105,CIP,Almaty,rail,yes

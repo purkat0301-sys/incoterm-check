@@ -1,0 +1,26 @@
+{
+  "shots": [
+    {
+      "output": "docs/csv.svg",
+      "command": [
+        "incoterm-check",
+        "csv",
+        "examples/shipments.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 120,
+      "title": "incoterm-check csv examples/shipments.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": [
+        "incoterm-check",
+        "csv",
+        "examples/shipments-clean.csv"
+      ],
+      "expect_exit": 0,
+      "cols": 100,
+      "title": "incoterm-check csv examples/shipments-clean.csv"
+    }
+  ]
+}

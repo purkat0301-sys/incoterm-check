@@ -1,0 +1,5 @@
+6 shipment(s): 4 error(s), 0 warning(s)
+  row 2: error: water-term-wrong-mode: mode: FOB is a sea / inland-waterway term, but the mode is 'air'
+  row 3: error: insurance-required: insurance: CIF requires cargo insurance, but insurance is 'no'
+  row 4: error: withdrawn-term: term: DAT was withdrawn in 2020; the 2020 successor is DPU
+  row 5: error: missing-place: place: DAP needs a named place of arrival
