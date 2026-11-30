@@ -1,0 +1,5 @@
+shipment_id,incoterm,place,mode,insurance
+S-100,FOB,Shanghai,sea,no
+S-105,CIP,Almaty,rail,yes
+S-106,EXW,Seller warehouse Almaty,road,no
+S-107,DPU,Buyer warehouse Berlin,truck,no
